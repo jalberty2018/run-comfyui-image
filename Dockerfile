@@ -49,7 +49,7 @@ RUN set -eux; \
 RUN set -eux; \
     export GIT_TERMINAL_PROMPT=0; \
     git -c http.version="$GIT_HTTP_VERSION" clone \
-      --depth=1 --filter=blob:none --no-checkout \
+      --depth=1 --branch v1.2.9 --filter=blob:none --no-checkout \
       https://github.com/willmiao/ComfyUI-Lora-Manager.git; \
     git -C ComfyUI-Lora-Manager -c http.version="$GIT_HTTP_VERSION" \
       sparse-checkout set --no-cone \
